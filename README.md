@@ -1,6 +1,6 @@
 # 次世代工学研究室
 
-[三条市立大学 工学部 次世代工学研究室のWebサイト](https://quatroimage7-collab.github.io/nextgen-lab/)
+[三条市立大学 工学部 次世代工学研究室のWebサイト](https://nextgen-engineering-lab.github.io/)
 
 AIと機械工学を組み合わせ、四足歩行ロボット、ドローンの音響定位、レーザ加工を研究しています。
 
